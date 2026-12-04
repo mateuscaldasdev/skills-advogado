@@ -1,0 +1,9 @@
+{
+  "name": "advogado",
+  "description": "Quatro skills do Claude para escritório de advocacia: transcreve a reunião com o cliente no seu computador, escreve a réplica no modelo do escritório, pesquisa jurisprudência só com número de processo e link, e transforma dúvida de cliente em roteiro de vídeo dentro das regras da OAB.",
+  "version": "1.0.0",
+  "author": { "name": "Mateus Caldas", "url": "https://www.instagram.com/maateuscaldas" },
+  "homepage": "https://github.com/mateuscaldasdev/skills-advogado",
+  "repository": "https://github.com/mateuscaldasdev/skills-advogado",
+  "keywords": ["advocacia", "advogado", "direito", "juridico", "transcricao", "peticao"]
+}

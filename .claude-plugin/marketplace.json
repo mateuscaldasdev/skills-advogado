@@ -1,0 +1,15 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "skills-advogado",
+  "description": "Skills do Claude para escritório de advocacia",
+  "owner": { "name": "Mateus Caldas", "url": "https://www.instagram.com/maateuscaldas" },
+  "plugins": [
+    {
+      "name": "advogado",
+      "description": "Quatro skills para o advogado: transcrição de reunião, réplica no modelo do escritório, pesquisa com fonte e roteiro de conteúdo.",
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/mateuscaldasdev/skills-advogado"
+    }
+  ]
+}
