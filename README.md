@@ -1,4 +1,4 @@
-# 4 skills de advogado para o Claude Code
+# 4 skills para advogados no Claude Code
 
 | Skill | Você entrega | Ela devolve |
 |---|---|---|
