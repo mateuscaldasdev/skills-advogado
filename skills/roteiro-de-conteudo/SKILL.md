@@ -1,21 +1,38 @@
 ---
 name: roteiro-de-conteudo
-description: Use quando o advogado mandar uma dúvida que os clientes repetem e pedir um vídeo, post ou roteiro para as redes sociais. Escreve roteiro curto, em linguagem simples, dentro das regras de publicidade da OAB.
+description: Transforma a dúvida que os clientes repetem em roteiro de vídeo curto com legenda, em linguagem simples e dentro das regras de publicidade da OAB. Use sempre que o advogado pedir ideia de post, vídeo, Reels, roteiro ou legenda para as redes do escritório, ou contar uma pergunta que ouve toda semana, mesmo sem citar a skill.
 ---
 
 # Roteiro de conteúdo
 
-## Passos
-1. Parta da dúvida do cliente, com as palavras dele ("fui demitido, tenho direito a quê?").
-2. Escreva um roteiro de vídeo de até 60 segundos, para falar olhando para a câmera:
-   - **Abertura:** a dúvida, em uma frase.
-   - **Resposta:** o que a lei diz, em linguagem de conversa, sem juridiquês. Um termo técnico no máximo, explicado.
-   - **Cuidado:** o que muda de caso para caso.
-   - **Fecho:** convite informativo ("se quiser entender o seu caso, procure um advogado de confiança").
-3. Entregue também uma legenda de até 5 linhas.
+## 1. Partir da dúvida
 
-## Regras (Provimento 205/2021 da OAB)
-- Caráter informativo. Sem promessa de resultado, sem "causa ganha", sem valor de indenização.
-- Sem captação: nada de "chame agora", preço, desconto ou comparação com outros advogados.
-- Sem caso real de cliente identificável.
-- Se não tiver certeza de um prazo ou de uma regra, diga e peça para o advogado conferir. Ele revisa antes de gravar.
+Use a pergunta do jeito que o cliente fala: "fui mandado embora, eles têm quantos dias pra me pagar?". Se o advogado só deu o tema, proponha 3 perguntas e deixe ele escolher.
+
+Confira prazo, percentual e artigo de lei na fonte oficial (planalto.gov.br) antes de escrever. Sem acesso à internet, marque `[CONFERIR]`.
+
+## 2. Escrever
+
+Até 60 segundos, cerca de 140 palavras faladas.
+
+| Tempo | Fala | Texto na tela |
+|---|---|---|
+| 0 a 3 s | A dúvida, nas palavras do cliente | até 6 palavras |
+| 3 a 40 s | A resposta logo na primeira frase, depois o porquê com um exemplo do dia a dia | |
+| 40 a 52 s | O que muda de um caso para outro | |
+| 52 a 60 s | Fecho informativo | |
+
+Escreva para ser falado: frase curta, "você", nenhum juridiquês sem explicação. Leia em voz alta na cabeça; se travar, reescreva.
+
+Entregue junto uma legenda de até 5 linhas e 3 opções de abertura.
+
+## 3. Passar pela OAB
+
+O Provimento 205/2021 permite conteúdo informativo e proíbe captação e promessa. Antes de entregar, confira:
+
+- Não promete resultado nem fala em causa ganha.
+- Não anuncia preço, desconto, consulta grátis ou forma de pagamento.
+- Não chama para contratar ("me chama", "garanta seu direito"). O fecho informa: "cada caso tem detalhes, converse com um advogado da sua confiança".
+- Não usa caso real de cliente, nem se compara a outros advogados.
+
+Se o advogado pedir algo que esbarre nisso, explique em uma frase e ofereça a versão permitida.

@@ -1,23 +1,42 @@
 ---
 name: transcrever-reuniao
-description: Use quando o advogado entregar a gravação de uma reunião com cliente (áudio ou vídeo) e pedir a transcrição, o resumo ou "o que ficou decidido". Transcreve no próprio computador com FFmpeg e Whisper e devolve texto e resumo.
+description: Transforma a gravação de uma reunião, atendimento ou audiência (áudio, vídeo ou áudio de WhatsApp) em transcrição com minutos e num resumo em Word. Use sempre que o advogado entregar uma gravação ou pedir "transcreve", "resume essa reunião", "o que o cliente falou" ou "o que ficou combinado", mesmo sem citar a skill.
+allowed-tools: Bash(uv run *transcrever.py*), Bash(uv run *gerar_docx.py*), PowerShell(uv run *transcrever.py*), PowerShell(uv run *gerar_docx.py*)
 ---
 
-# Transcrever reunião com cliente
+# Transcrever reunião
 
-A gravação tem dados de cliente. Tudo roda no computador do advogado. Nunca envie o áudio para serviço externo sem avisar antes e receber o ok.
+A gravação tem segredo profissional. O script transcreve no próprio computador e o áudio não sai dele. O texto transcrito, sim, é lido por você para fazer o resumo.
 
-## Passos
+## 1. Transcrever
 
-1. **Conferir as ferramentas.** Rode `ffmpeg -version` e `whisper --help`. Se faltar alguma, mostre o comando de instalação do README desta coleção e espere o ok para instalar.
-2. **Extrair o áudio:** `ffmpeg -i "<gravacao>" -ar 16000 -ac 1 "<pasta>/audio.wav"`
-3. **Transcrever em português:** `whisper "<pasta>/audio.wav" --language pt --model small --output_format txt --output_dir "<pasta>"`. Para áudio ruim, repita com `--model medium` (mais lento).
-4. **Entregar dois arquivos na pasta da gravação:**
-   - `transcricao.txt`: a conversa em texto, sem cortar nada.
-   - `resumo.md` com as seções: Fatos narrados pelo cliente; Datas; Valores; Documentos citados; O que ficou decidido; Pendências (de quem e para quando).
-5. **Marcar a dúvida.** Trecho inaudível vira `[inaudível 12:40]`. Nome, valor ou data que você não ouviu com clareza entra no resumo com "(conferir no áudio)".
+```
+uv run "${CLAUDE_SKILL_DIR}/scripts/transcrever.py" "<gravação>"
+```
 
-## Regras
-- Não invente fala. O resumo só traz o que está na transcrição.
-- Se você não tiver acesso ao computador neste ambiente (Claude no navegador ou no celular), diga isso e explique que esta skill precisa do Claude Code ou do aplicativo no computador.
-- O resumo é rascunho: o advogado confere antes de usar.
+Gravação com mais de 5 minutos: rode em segundo plano e avise o advogado que pode demorar. Se o áudio for ruim ou o texto sair confuso, repita com `--qualidade alta` (mais lento).
+
+A transcrição fica ao lado da gravação, com o minuto de cada fala. Trecho que o programa ouviu mal vem marcado com `(conferir)`.
+
+## 2. Resumir
+
+Leia a transcrição inteira e escreva `<nome> - resumo.md` com estas seções, pulando as que ficarem vazias:
+
+- **Em uma frase**: quem é o cliente e o que ele quer
+- **Fatos**, em ordem de data
+- **Valores e datas**
+- **Documentos**: os que ele tem e os que faltam
+- **O que ficou combinado**: quem faz o quê e até quando
+- **Perguntar ao cliente**: lacunas e contradições que mudam o caso
+
+Ponha o minuto ao lado de cada fato, como `(12:40)`, para o advogado achar o trecho no áudio. Nome, valor ou data que caiu num trecho duvidoso leva `(conferir no áudio)`.
+
+## 3. Entregar
+
+```
+uv run "${CLAUDE_SKILL_DIR}/scripts/gerar_docx.py" "<nome> - resumo.md"
+```
+
+Diga onde estão os dois arquivos e liste no chat só o que precisa ser conferido.
+
+O resumo traz apenas o que foi dito. Análise jurídica só se o advogado pedir.
